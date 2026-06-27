@@ -1,0 +1,81 @@
+id,label_jp,ja_name,name_match,label_en,custom_heading_ja,ja_heading,heading_match,custom_heading_en,custom_effect_ja,ja_effect,effect_match,custom_effect_en,has_v2_all,notes
+ind_quick_p2,クイック構成値+2,クイック構成値+2,yes,,,,yes,,クイック構成値+2 / 補充間隔-0.02秒,クイック構成値+2 / 補充間隔-0.02秒,yes,Quick +2 / draw interval -0.02s,yes,個別構成値増加に小さな防御/テンポ補助を付与
+ind_strike_p2,ストライク構成値+2,ストライク構成値+2,yes,,,,yes,,ストライク構成値+2 / 最大HP+4,ストライク構成値+2 / 最大HP+4,yes,Strike +2 / Max HP +4,yes,個別構成値増加に小さな防御/テンポ補助を付与
+ind_heavy_p2,ヘビー構成値+2,ヘビー構成値+2,yes,,,,yes,,ヘビー構成値+2 / 被妨害時間-6%,ヘビー構成値+2 / 被妨害時間-6%,yes,Heavy +2 / Interrupt taken -6%,yes,個別構成値増加に小さな防御/テンポ補助を付与
+ind_recover_p2,リカバー構成値+2,リカバー構成値+2,yes,,,,yes,,リカバー構成値+2 / 被ダメージ-4%,リカバー構成値+2 / 被ダメージ-4%,yes,Recover +2 / Damage taken -4%,yes,個別構成値増加に小さな防御/テンポ補助を付与
+ind_quick_p3,クイック構成値+3,クイック構成値+3,yes,,,,yes,,クイック構成値+3 / 補充間隔-0.03秒,クイック構成値+3 / 補充間隔-0.03秒,yes,Quick +3 / draw interval -0.03s,yes,個別構成値増加に小さな防御/テンポ補助を付与
+ind_strike_p3,ストライク構成値+3,ストライク構成値+3,yes,,,,yes,,ストライク構成値+3 / 最大HP+6,ストライク構成値+3 / 最大HP+6,yes,Strike +3 / Max HP +6,yes,個別構成値増加に小さな防御/テンポ補助を付与
+ind_heavy_p3,ヘビー構成値+3,ヘビー構成値+3,yes,,,,yes,,ヘビー構成値+3 / 被妨害時間-9%,ヘビー構成値+3 / 被妨害時間-9%,yes,Heavy +3 / Interrupt taken -9%,yes,個別構成値増加に小さな防御/テンポ補助を付与
+ind_recover_p3,リカバー構成値+3,リカバー構成値+3,yes,,,,yes,,リカバー構成値+3 / 被ダメージ-6%,リカバー構成値+3 / 被ダメージ-6%,yes,Recover +3 / Damage taken -6%,yes,個別構成値増加に小さな防御/テンポ補助を付与
+ind_all_p1,4系統の構成値+1,4系統の構成値+1,yes,,,,yes,,,,yes,,yes,
+ind_all_p2,4系統の構成値+2,4系統の構成値+2,yes,,,,yes,,,,yes,,yes,
+pow_quick_add1,クイック基礎威力+1,クイック基礎威力+1,yes,Quick Base Power +1,クイック基礎威力,クイック基礎威力,yes,Quick Base Power,,,yes,,yes,v750: 固定威力+をUnique成果へ整理
+pow_strike_add2,ストライク基礎威力+2,ストライク基礎威力+2,yes,Strike Base Power +2,ストライク基礎威力,ストライク基礎威力,yes,Strike Base Power,,,yes,,yes,v750: 固定威力+をUnique成果へ整理
+pow_heavy_add4,ヘビー基礎威力+4,ヘビー基礎威力+4,yes,Heavy Base Power +4,ヘビー基礎威力,ヘビー基礎威力,yes,Heavy Base Power,,,yes,,yes,v750: 固定威力+をUnique成果へ整理
+dmg_quick_p10,クイック威力+10%,クイック威力+10%,yes,,,,yes,,,,yes,,yes,
+dmg_strike_p10,ストライク威力+10%,ストライク威力+10%,yes,,,,yes,,,,yes,,yes,
+dmg_heavy_p10,ヘビー威力+10%,ヘビー威力+10%,yes,,,,yes,,,,yes,,yes,
+dmg_quick_p15,クイック威力+15%,クイック威力+15%,yes,,,,yes,,,,yes,,yes,
+dmg_strike_p15,ストライク威力+15%,ストライク威力+15%,yes,,,,yes,,,,yes,,yes,
+dmg_heavy_p15,ヘビー威力+15%,ヘビー威力+15%,yes,,,,yes,,,,yes,,yes,
+dmg_all_p5,与ダメージ+6%,与ダメージ+6%,yes,,,,yes,,,,yes,,yes,
+dmg_all_p10,与ダメージ+9%,与ダメージ+9%,yes,,,,yes,,,,yes,,yes,
+sp_interrupt_mul_m10,被妨害時間-60%,被妨害時間-60%,yes,,,,yes,,被妨害時間-60%,被妨害時間-60%,yes,Interrupt taken -60%,yes,v752: Legend水準に合わせて-60%へ強化
+sp_cast_all_m10,全詠唱時間-20%,全詠唱時間-20%,yes,,,,yes,,全詠唱時間-20%,全詠唱時間-20%,yes,All cast time -20%,yes,
+ind_any_p4,任意1系統+4,任意1系統+4,yes,,,,yes,,任意1系統+4,任意1系統+4,yes,Choose one track +4,yes,ステージ限定ユニークの例。実装時に選択UIが必要
+ind_reforge_any_p3_m2,任意1系統+4 / 別1系統-2,任意1系統+4 / 別1系統-2,yes,Reforge,調律構成転換,調律構成転換,yes,Reforge,任意1系統+4 / 別1系統-2,任意1系統+4 / 別1系統-2,yes,One chosen track +4 / another -2,yes,方向転換用Unique。任意1系統を+3し、別の系統を-3。選択UIは上げる系統→下げる系統の順。
+sp_draw_interval_m01,補充間隔-0.3秒,補充間隔-0.3秒,yes,,,,yes,,補充間隔-0.3秒,補充間隔-0.3秒,yes,Draw interval -0.3s,yes,
+sp_quick_complete_strike_cast_m10_2s,クイック命中後0.40秒以内に次に詠唱開始したカードがストライク → 詠唱時間-60%、与ダメージ+20%,クイック命中後0.40秒以内に次に詠唱開始したカードがストライク → 詠唱時間-60%、与ダメージ+20%,yes,,,,yes,,クイック命中後0.40秒以内に次に詠唱開始したカードがストライク → 詠唱時間-60%、与ダメージ+20%,クイック命中後0.40秒以内に次に詠唱開始したカードがストライク → 詠唱時間-60%、与ダメージ+20%,yes,"After Quick hit, next Strike started within 0.40s: cast time -60%, damage dealt +20%",yes,v752: 高速Strike連携。最終乗算寄りから与ダメージ+へ整理
+sp_strike_complete_heavy_interrupt_m10_3s,ストライク命中後0.40秒以内に次に詠唱開始したカードがヘビー → 詠唱時間-40%、与ダメージ+35%,ストライク命中後0.40秒以内に次に詠唱開始したカードがヘビー → 詠唱時間-40%、与ダメージ+35%,yes,,,,yes,,ストライク命中後0.40秒以内に次に詠唱開始したカードがヘビー → 詠唱時間-40%、与ダメージ+35%,ストライク命中後0.40秒以内に次に詠唱開始したカードがヘビー → 詠唱時間-40%、与ダメージ+35%,yes,"After Strike hit, next Heavy started within 0.40s: cast time -40%, damage dealt +35%",yes,v752: ヘビーへ繋ぐダメージ重視連携。被妨害補助は廃止
+sp_heavy_complete_recover_cast_m15_3s,ヘビー命中後0.40秒以内に次に詠唱開始したカードがリカバー → 詠唱時間-50%、回復量+4,ヘビー命中後0.40秒以内に次に詠唱開始したカードがリカバー → 詠唱時間-50%、回復量+4,yes,,,,yes,,ヘビー命中後0.40秒以内に次に詠唱開始したカードがリカバー → 詠唱時間-50%、回復量+4,ヘビー命中後0.40秒以内に次に詠唱開始したカードがリカバー → 詠唱時間-50%、回復量+4,yes,"After Heavy hit, next Recover started within 0.40s: cast time -50%, healing +4",yes,v752: ヘビー後の立て直し連携。詠唱中被ダメ軽減は廃止
+sp_recover_complete_quick_interrupt_p10_3s,リカバー完了後0.40秒以内に次に詠唱開始したカードがクイック → 補充まで-1.0秒、HP3回復,リカバー完了後0.40秒以内に次に詠唱開始したカードがクイック → 補充まで-1.0秒、HP3回復,yes,,,,yes,,リカバー完了後0.40秒以内に次に詠唱開始したカードがクイック → 補充まで-1.0秒、HPを3回復,リカバー完了後0.40秒以内に次に詠唱開始したカードがクイック → 補充まで-1.0秒、HPを3回復,yes,"After Recover completes, next Quick started within 0.40s: next draw -1.0s, heal 3 HP",yes,v752: R→Qは高速化でなく回転/回復を強める
+sp_discard_attack,ディスカード アタック,ディスカード アタック,yes,Discard Attack,ディスカード アタック,ディスカード アタック,yes,Discard Attack,廃棄時、次に詠唱開始した攻撃カードの与ダメージ+25%,廃棄時、次に詠唱開始した攻撃カードの与ダメージ+25%,yes,On discard: next cast-started attack card damage +25%,yes,v781: 廃棄時の次攻撃与ダメージ強化へ単機能化。詠唱時間/被妨害/補充まで補助は廃止。
+sp_discard_shift,ディスカードシフト,ディスカードシフト,yes,Discard Shift,ディスカードシフト（廃止）,ディスカードシフト（廃止）,yes,Discard Shift (retired),廃止済み（候補には出現しない）,廃止済み（候補には出現しない）,yes,Retired. This reward no longer appears as a candidate.,yes,v781: 廃止。旧ディスカードシフト（詠唱時間短縮系）は候補に出現しない。
+sp_discard_jam,ディスカード ジャムリロード,ディスカード ジャムリロード,yes,Discard Jam Reload,ディスカード ジャムリロード,ディスカード ジャムリロード,yes,Discard Jam Reload,廃棄時、補充短縮-0.5秒。最も完了に近い敵詠唱カードへ基礎遅延+1.0秒。廃棄CD-1.0秒,廃棄時、補充短縮-0.5秒。最も完了に近い敵詠唱カードへ基礎遅延+1.0秒。廃棄CD-1.0秒,yes,On discard: next draw -0.5s; delay the enemy cast closest to completion by +1.0s base; discard CD -1.0s,yes,v781: 廃棄時の待機札循環を主目的に再調整。基礎遅延は介入おまけ、廃棄CD短縮は-1.0秒。
+sp_post_cast_lock_m50,詠唱後硬直を0にする,詠唱後硬直を0にする,yes,,,,yes,,詠唱後硬直を0にする,詠唱後硬直を0にする,yes,Remove post-cast lock,yes,全カードのpost-cast lockを0にする
+core_any_lv1,コア強化,コア強化,yes,,,,yes,,,,yes,,yes,コア強化。既に解放済みのコアのみ選択可能。1ラン中2回まで
+core_expand,コア拡張,コア拡張,yes,,,,yes,,,,yes,,yes,追加取得可能な未取得コアを1つ選び、Lv1で取得する。対象系統構成値7以上＋同系統に取得済みコアが1つ以上ある場合のみ候補化。将来の3コア目にも対応する直接コア選択式。1ラン中2回まで
+core_awaken,コア覚醒,コア覚醒,yes,,,,yes,,,,yes,,yes,未取得のコアを1つ選び、解放条件を無視してLv1で取得する。進行度上限内かつ装備ルール上取得可能なコアのみ対象。1ラン中2回まで
+hp_max_p8,最大HP+10,最大HP+10,yes,,,,yes,,,,yes,,yes,素直な耐久枠
+hp_max_p12,最大HP+15,最大HP+15,yes,,,,yes,,,,yes,,yes,素直な耐久枠
+sp_dmg_taken_m05,被ダメージ-8%,被ダメージ-8%,yes,,,,yes,,,,yes,,yes,素直な耐久枠
+sp_dmg_taken_m08,被ダメージ-12%,被ダメージ-12%,yes,,,,yes,,,,yes,,yes,素直な耐久枠
+sp_dmg_taken_casting_m10,詠唱中の被ダメージ-12%,詠唱中の被ダメージ-12%,yes,,,,yes,,,,yes,,yes,条件付き耐久
+sp_dmg_taken_casting_m15,詠唱中の被ダメージ-18%,詠唱中の被ダメージ-18%,yes,,,,yes,,,,yes,,yes,条件付き耐久（エピック相当）
+sp_dmg_taken_idle_m10,待機中の被ダメージ-16%,待機中の被ダメージ-16%,yes,,,,yes,,,,yes,,yes,条件付き耐久
+sp_dmg_taken_idle_m15,待機中の被ダメージ-24%,待機中の被ダメージ-24%,yes,,,,yes,,,,yes,,yes,条件付き耐久（エピック相当）
+sp_dmg_taken_flat_m1,最終被ダメージ-2,最終被ダメージ-2,yes,,耐久,耐久,yes,Survival,最終被ダメージ-2,最終被ダメージ-2,yes,Final damage taken -2,yes,最終被ダメージを1軽減
+sp_slot_break_guard_p1,各バトル、初回の敵ヘビーを完全無効化。無効化するまで被ダメージ-15%,各バトル、初回の敵ヘビーを完全無効化。無効化するまで被ダメージ-15%,yes,Completely negate the first enemy Heavy each battle. Damage taken -15% until it triggers,ヘビー保険,ヘビー保険,yes,Heavy Safeguard,各バトル、初回の敵ヘビーを完全無効化。無効化するまで被ダメージ-15%,各バトル、初回の敵ヘビーを完全無効化。無効化するまで被ダメージ-15%,yes,"Completely negate the first enemy Heavy each battle. Until it triggers, damage taken -15%",yes,v781: 初回敵ヘビー完全無効に加え、無効化するまで被ダメージ-15%を付与。
+trim_quick_offense,調律構成圧縮,調律構成圧縮,yes,Deck Compression,調律構成圧縮,調律構成圧縮,yes,Deck Compression,クイック構成値-2、与ダメージ+5%、被妨害時間-8%,クイック構成値-2、与ダメージ+5%、被妨害時間-8%,yes,"Quick -2, damage dealt +5%, interrupt taken -8%",yes,v753: Trimを1系統へ統合。圧縮＋与ダメージ/被妨害補助。
+trim_strike_offense,調律構成圧縮,調律構成圧縮,yes,Deck Compression,調律構成圧縮,調律構成圧縮,yes,Deck Compression,ストライク構成値-2、与ダメージ+5%、被妨害時間-8%,ストライク構成値-2、与ダメージ+5%、被妨害時間-8%,yes,"Strike -2, damage dealt +5%, interrupt taken -8%",yes,v753: Trimを1系統へ統合。圧縮＋与ダメージ/被妨害補助。
+trim_heavy_offense,調律構成圧縮,調律構成圧縮,yes,Deck Compression,調律構成圧縮,調律構成圧縮,yes,Deck Compression,ヘビー構成値-2、与ダメージ+5%、被妨害時間-8%,ヘビー構成値-2、与ダメージ+5%、被妨害時間-8%,yes,"Heavy -2, damage dealt +5%, interrupt taken -8%",yes,v753: Trimを1系統へ統合。圧縮＋与ダメージ/被妨害補助。
+trim_recover_offense,調律構成圧縮,調律構成圧縮,yes,Deck Compression,調律構成圧縮,調律構成圧縮,yes,Deck Compression,リカバー構成値-2、与ダメージ+5%、被妨害時間-8%,リカバー構成値-2、与ダメージ+5%、被妨害時間-8%,yes,"Recover -2, damage dealt +5%, interrupt taken -8%",yes,v753: Trimを1系統へ統合。圧縮＋与ダメージ/被妨害補助。
+ind_reforge_any_p3_m3,任意1系統+3 / 別1系統-3,任意1系統+3 / 別1系統-3,yes,Reforge,調律構成転換,調律構成転換,yes,Reforge,任意1系統+3 / 別1系統-3,任意1系統+3 / 別1系統-3,yes,One chosen track +3 / another -3,yes,方向転換用Unique。任意1系統を+3し、別の系統を-3。選択UIは上げる系統→下げる系統の順。
+legend_inscription_plus1,発動中コアの刻印対象+1,発動中コアの刻印対象+1,yes,,刻印増幅,刻印増幅,yes,Inscription Amplifier,発動中コアの刻印対象+1,発動中コアの刻印対象+1,yes,Active core inscription card count +1,yes,発動中コアの対応系統で刻印対象を増やし、必要なら構成値を最低2に引き上げる
+legend_attack_recover_power,攻撃カード威力+30%、リカバー回復量+3,攻撃カード威力+30%、リカバー回復量+3,yes,,総合火力,総合火力,yes,Total Power,攻撃カード威力+30%、リカバー回復量+3,攻撃カード威力+30%、リカバー回復量+3,yes,"Attack card power +30%, Recover healing +3",yes,攻撃3系統は威力+30%、Recoverは回復量+3
+legend_hp_damage_guard,最大HP+30、被ダメージ-20%,最大HP+30、被ダメージ-20%,yes,,総合耐久,総合耐久,yes,Total Survival,最大HP+30、被ダメージ-20%,最大HP+30、被ダメージ-20%,yes,"Max HP +30, damage taken -20%",yes,耐久Legend
+track_threshold_quick_draw,クイック構成値7/11/15以上で、クイック完了後補充短縮,クイック構成値7/11/15以上で、クイック完了後補充短縮,yes,,プラン：クイック,プラン：クイック,yes,Plan: Quick,クイック構成値7/11/15以上で、クイック完了後補充短縮-0.1秒 / -0.15秒 / -0.2秒,クイック構成値7/11/15以上で、クイック完了後補充短縮-0.1秒 / -0.15秒 / -0.2秒,yes,"At Quick count 7/11/15+: after Quick completes, next draw -0.1s / -0.15s / -0.2s",yes,Quick構成値7/11/15以上でQuick完了後補充短縮-0.1/-0.15/-0.2秒
+track_threshold_strike_damage,ストライク構成値7/11/15以上で、ストライク威力上昇,ストライク構成値7/11/15以上で、ストライク威力上昇,yes,,プラン：ストライク,プラン：ストライク,yes,Plan: Strike,ストライク構成値7/11/15以上で、ストライク威力+10% / +15% / +20%,ストライク構成値7/11/15以上で、ストライク威力+10% / +15% / +20%,yes,At Strike count 7/11/15+: Strike power +10% / +15% / +20%,yes,Strike構成値7/11/15以上でStrike威力+10/+15/+20%
+track_threshold_heavy_cast,ヘビー構成値7/11/15以上で、ヘビー詠唱時間短縮,ヘビー構成値7/11/15以上で、ヘビー詠唱時間短縮,yes,,プラン：ヘビー,プラン：ヘビー,yes,Plan: Heavy,ヘビー構成値7/11/15以上で、ヘビー詠唱時間-6% / -9% / -12%,ヘビー構成値7/11/15以上で、ヘビー詠唱時間-6% / -9% / -12%,yes,At Heavy count 7/11/15+: Heavy cast time -6% / -9% / -12%,yes,Heavy構成値7/11/15以上でHeavy詠唱時間-6/-9/-12%
+track_threshold_recover_heal,リカバー構成値7/11/15以上で、リカバー回復量上昇,リカバー構成値7/11/15以上で、リカバー回復量上昇,yes,,プラン：リカバー,プラン：リカバー,yes,Plan: Recover,リカバー構成値7/11/15以上で、リカバー回復量+2 / +3 / +4,リカバー構成値7/11/15以上で、リカバー回復量+2 / +3 / +4,yes,At Recover count 7/11/15+: Recover healing +2 / +3 / +4,yes,Recover構成値7/11/15以上でRecover回復量+2/+3/+4
+core_resonance_knife_quick_draw,コア残響：風 / 速攻の詠唱時間短縮+5pt / クイック追加妨害割合+5pt,コア残響：風 / 速攻の詠唱時間短縮+5pt / クイック追加妨害割合+5pt,yes,Core Echo: Knife / Tempo cast reduction +5pt / Quick interrupt ratio +5pt,コア残響：風,コア残響：風,yes,Core Echo: Knife,速攻の詠唱時間短縮+5pt / クイック追加妨害割合+5pt,速攻の詠唱時間短縮+5pt / クイック追加妨害割合+5pt,yes,Tempo cast reduction +5pt / Quick interrupt ratio +5pt,yes,
+core_resonance_sword_stack,コア昇華：鋼 / ストライク完了時、25%で鋼スタック+1,コア昇華：鋼 / ストライク完了時、25%で鋼スタック+1,yes,Core Ascension: Steel / On Strike completion: 25% chance to gain Steel stack +1,コア昇華：鋼,コア昇華：鋼,yes,Core Ascension: Steel,ストライク完了時、25%で鋼スタック+1,ストライク完了時、25%で鋼スタック+1,yes,On Strike completion: 25% chance to gain Steel stack +1,yes,
+core_resonance_hammer_break_lock,コア残響：岩 / ヘビーで詠唱中カード破壊時、進行率に応じて5〜10ダメージ,コア残響：岩 / ヘビーで詠唱中カード破壊時、進行率に応じて5〜10ダメージ,yes,Core Echo: Hammer / When Heavy breaks a casting card: deal 5-10 damage based on cast progress,コア残響：岩,コア残響：岩,yes,Core Echo: Hammer,ヘビーで詠唱中カード破壊時、進行率に応じて5〜10ダメージ,ヘビーで詠唱中カード破壊時、進行率に応じて5〜10ダメージ,yes,When Heavy breaks a casting card: deal 5-10 damage based on cast progress,yes,
+core_resonance_lightning_burst_damage,コア残響：雷 / 感電爆発ダメージ+25%,コア残響：雷 / 感電爆発ダメージ+25%,yes,Core Echo: Lightning / Shock burst damage +25%,コア残響：雷,コア残響：雷,yes,Core Echo: Lightning,感電爆発ダメージ+25%,感電爆発ダメージ+25%,yes,Shock burst damage +25%,yes,
+core_resonance_ice_freeze_time,コア残響：氷 / 凍結時間+0.2秒,コア残響：氷 / 凍結時間+0.2秒,yes,Core Echo: Ice / Freeze duration +0.2s,コア残響：氷,コア残響：氷,yes,Core Echo: Ice,凍結時間+0.2秒,凍結時間+0.2秒,yes,Freeze duration +0.2s,yes,
+core_resonance_fire_burn_damage,コア残響：炎 / 燃焼時間+2.0秒,コア残響：炎 / 燃焼時間+2.0秒,yes,Core Echo: Fire / Burn duration +2.0s,コア残響：炎,コア残響：炎,yes,Core Echo: Fire,燃焼時間+2.0秒,燃焼時間+2.0秒,yes,Burn duration +2.0s,yes,
+core_resonance_heal_regen_time,コア残響：生命 / 再生時間+1.0秒,コア残響：生命 / 再生時間+1.0秒,yes,Core Echo: Heal / Regen duration +1.0s,コア残響：生命,コア残響：生命,yes,Core Echo: Heal,再生時間+1.0秒,再生時間+1.0秒,yes,Regen duration +1.0s,yes,
+core_resonance_barrier_amount,コア残響：結晶 / バリア耐久+30%,コア残響：結晶 / バリア耐久+30%,yes,Core Echo: Barrier / Barrier durability +30%,コア残響：結晶,コア残響：結晶,yes,Core Echo: Barrier,バリア耐久+30%,バリア耐久+30%,yes,Barrier durability +30%,yes,
+core_unique_knife_interrupt_draw,コア昇華：風 / クイック完了時のクイック返却率+15pt,コア昇華：風 / クイック完了時のクイック返却率+15pt,yes,Core Ascension: Knife / Quick return chance on completion +15pt,コア昇華：風,コア昇華：風,yes,Core Ascension: Knife,クイック完了時のクイック返却率+15pt,クイック完了時のクイック返却率+15pt,yes,Quick return chance on completion +15pt,yes,
+core_unique_sword_followup_power,コア残響：鋼 / 鋼追撃威力+30pt,コア残響：鋼 / 鋼追撃威力+30pt,yes,Core Echo: Steel / Steel follow-up power +30pt,コア残響：鋼,コア残響：鋼,yes,Core Echo: Steel,鋼追撃威力+30pt,鋼追撃威力+30pt,yes,Steel follow-up power +30pt,yes,
+core_unique_hammer_break_momentum,コア昇華：岩 / 破壊対象選定時、ヘビー＞リカバー＞ストライク＞クイック の順に優先する,コア昇華：岩 / 破壊対象選定時、ヘビー＞リカバー＞ストライク＞クイック の順に優先する,yes,"Core Ascension: Hammer / When choosing break targets, prioritize Heavy > Recover > Strike > Quick",コア昇華：岩,コア昇華：岩,yes,Core Ascension: Hammer,破壊対象選定時、ヘビー＞リカバー＞ストライク＞クイック の順に優先する,破壊対象選定時、ヘビー＞リカバー＞ストライク＞クイック の順に優先する,yes,"When choosing break targets, prioritize Heavy > Recover > Strike > Quick",yes,
+core_unique_lightning_extra_stack,コア昇華：雷 / クイック完了時の追加感電スタック率+50pt,コア昇華：雷 / クイック完了時の追加感電スタック率+50pt,yes,Core Ascension: Lightning / Extra Shock stack chance on Quick complete +50pt,コア昇華：雷,コア昇華：雷,yes,Core Ascension: Lightning,クイック完了時の追加感電スタック率+50pt,クイック完了時の追加感電スタック率+50pt,yes,Extra Shock stack chance on Quick complete +50pt,yes,
+core_unique_ice_shatter_bonus,コア昇華：氷 / 脆化中の敵への与ダメージ+10pt、脆化時間+1.0秒,コア昇華：氷 / 脆化中の敵への与ダメージ+10pt、脆化時間+1.0秒,yes,"Core Ascension: Ice / Damage to Fragile enemies +10pt, Fragile duration +1.0s",コア昇華：氷,コア昇華：氷,yes,Core Ascension: Ice,脆化中の敵への与ダメージ+10pt、脆化時間+1.0秒,脆化中の敵への与ダメージ+10pt、脆化時間+1.0秒,yes,"Damage to Fragile enemies +10pt, Fragile duration +1.0s",yes,
+core_unique_fire_burst,コア昇華：炎 / 燃焼回収ダメージ+30%,コア昇華：炎 / 燃焼回収ダメージ+30%,yes,Core Ascension: Fire / Burn detonation damage +30%,コア昇華：炎,コア昇華：炎,yes,Core Ascension: Fire,燃焼回収ダメージ+30%,燃焼回収ダメージ+30%,yes,Burn detonation damage +30%,yes,
+core_unique_heal_hot_guard,コア昇華：生命 / 再生中、被ダメージ-20%。再生中にダメージを受けた時、再生1tick分の回復を即時発動する,コア昇華：生命 / 再生中、被ダメージ-20%。再生中にダメージを受けた時、再生1tick分の回復を即時発動する,yes,"Core Ascension: Heal / During Regen: damage taken -20%. When damaged during Regen, trigger one Regen tick as immediate healing.",コア昇華：生命,コア昇華：生命,yes,Core Ascension: Heal,再生中、被ダメージ-20%。再生中にダメージを受けた時、再生1tick分の回復を即時発動する,再生中、被ダメージ-20%。再生中にダメージを受けた時、再生1tick分の回復を即時発動する,yes,"During Regen: damage taken -20%. When damaged during Regen, trigger one Regen tick as immediate healing.",yes,
+core_unique_barrier_thickened_wall,コア昇華：結晶 / 新しいバリアを付与時、残っているバリア耐久の80%を加算する,コア昇華：結晶 / 新しいバリアを付与時、残っているバリア耐久の80%を加算する,yes,"Core Ascension: Barrier / When applying a new Barrier, add 80% of remaining Barrier durability.",コア昇華：結晶,コア昇華：結晶,yes,Core Ascension: Barrier,新しいバリアを付与時、残っているバリア耐久の80%を加算する,新しいバリアを付与時、残っているバリア耐久の80%を加算する,yes,"When applying a new Barrier, add 80% of remaining Barrier durability.",yes,
+sp_mid_band_offense,バランス,バランス,yes,Balance,バランス,バランス,yes,Balance,構成値3〜6の系統1つごとに、全体与ダメージ+3%、被妨害-5%,構成値3〜6の系統1つごとに、全体与ダメージ+3%、被妨害-5%,yes,"For each track at 3–6 deck count: damage dealt +3%, interrupt taken -5%",yes,v774 Balance: maxPerRun 1。v760 Balance: 3〜6枚の系統1つごとに、全体与ダメージ+3%、被妨害-5%。低枚数・多系統型の補助。
+sp_low_total_offense,リーン,リーン,yes,Lean,リーン,リーン,yes,Lean,合計構成値20以下の間、全体与ダメージ+6%、被妨害-10%。12以下なら効果2倍,合計構成値20以下の間、全体与ダメージ+6%、被妨害-10%。12以下なら効果2倍,yes,"While total deck count is 20 or lower: damage dealt +6%, interrupt taken -10%. Doubled at 12 or lower",yes,v774 Lean: maxPerRun 1。v760 Lean: 合計構成値20以下で全体与ダメージ+6%、被妨害-10%。12以下で2倍。少数精鋭型の補助。
+unique_stable_hp_guard,堅実耐久：最大HP+8 / 被ダメージ-6%,堅実耐久：最大HP+8 / 被ダメージ-6%,yes,Steady Guard: Max HP +8 / Damage taken -6%,堅実耐久,堅実耐久,yes,Steady Guard,最大HP+8 / 被ダメージ-6%,最大HP+8 / 被ダメージ-6%,yes,Max HP +8 / Damage taken -6%,yes,
+unique_stable_attack_guard,堅実攻防：与ダメージ+5% / 被ダメージ-6%,堅実攻防：与ダメージ+5% / 被ダメージ-6%,yes,Steady Assault Guard: Damage +5% / Damage taken -6%,堅実攻防,堅実攻防,yes,Steady Assault Guard,与ダメージ+5% / 被ダメージ-6%,与ダメージ+5% / 被ダメージ-6%,yes,Damage +5% / Damage taken -6%,yes,
+unique_stable_hp_attack,堅実成長：最大HP+8 / 与ダメージ+5%,堅実成長：最大HP+8 / 与ダメージ+5%,yes,Steady Growth: Max HP +8 / Damage +5%,堅実成長,堅実成長,yes,Steady Growth,最大HP+8 / 与ダメージ+5%,最大HP+8 / 与ダメージ+5%,yes,Max HP +8 / Damage +5%,yes,
