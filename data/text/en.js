@@ -64,13 +64,13 @@
       "id": "tuning_composition",
       "chapter": "Before Departure",
       "order": 40,
-      "title": "Tuning Composition",
+      "title": "Frequency Balance",
       "body": [
-        "Tuning composition adjusts which magic sigils the tuning board is more likely to raise on blank cards.",
+        "Frequency balance adjusts which magic sigils the tuning board is more likely to raise on blank cards.",
         "",
-        "Even with the same board, a different composition changes the choices available during a survey.",
+        "Even with the same board, a different frequency balance changes the choices available during a survey.",
         "",
-        "Adjusting the composition with the results I bring back feels close to deciding how I want to use my own tuning board."
+        "Adjusting the frequency balance with the results I bring back feels close to deciding how I want to use my own tuning board."
       ]
     },
     {
@@ -239,11 +239,11 @@
       "order": 160,
       "title": "Tuning Form",
       "body": [
-        "The technicians at the Tuning House examined the engraved line left in the crystal core. They checked which magic sigils it affected and how far it could be incorporated into the tuning composition.",
+        "The technicians at the Tuning House examined the engraved line left in the crystal core. They checked which magic sigils it affected and how far it could be incorporated into the frequency balance.",
         "",
         "After that, they adjusted my tuning board.",
         "",
-        "The usable shape that resulted is apparently called a tuning form. Choosing a tuning form before a survey lets the influence of the crystal core's engraved line be reflected in the tuning composition.",
+        "The usable shape that resulted is apparently called a tuning form. Choosing a tuning form before a survey lets the influence of the crystal core's engraved line be reflected in the frequency balance.",
         "",
         "The Tuning House decided to call each form by the name of the danger-zone core creature. Even though the line remains in my own crystal core, selecting that name makes me remember the synchronization in that danger zone."
       ]
@@ -831,54 +831,54 @@
   "rewards": {
     "byId": {
       "ind_quick_p2": {
-        "name": "Quick Composition +2",
-        "heading": "Composition Gain",
-        "effect": "Quick Composition Value +2 / Replenishment Interval -0.02s"
+        "name": "Quick Frequency +2",
+        "heading": "Frequency Gain",
+        "effect": "Quick Frequency +2 / Replenishment Interval -0.02s"
       },
       "ind_strike_p2": {
-        "name": "Strike Composition +2",
-        "heading": "Composition Gain",
-        "effect": "Strike Composition Value +2 / Max HP +4"
+        "name": "Strike Frequency +2",
+        "heading": "Frequency Gain",
+        "effect": "Strike Frequency +2 / Max HP +4"
       },
       "ind_heavy_p2": {
-        "name": "Heavy Composition +2",
-        "heading": "Composition Gain",
-        "effect": "Heavy Composition Value +2 / Disruption Taken Reduction 6%"
+        "name": "Heavy Frequency +2",
+        "heading": "Frequency Gain",
+        "effect": "Heavy Frequency +2 / Disruption Taken Reduction 6%"
       },
       "ind_recover_p2": {
-        "name": "Recover Composition +2",
-        "heading": "Composition Gain",
-        "effect": "Recover Composition Value +2 / Damage Taken Reduction 4%"
+        "name": "Recover Frequency +2",
+        "heading": "Frequency Gain",
+        "effect": "Recover Frequency +2 / Damage Taken Reduction 4%"
       },
       "ind_quick_p3": {
-        "name": "Quick Composition +3",
-        "heading": "Composition Gain",
-        "effect": "Quick Composition Value +3 / Replenishment Interval -0.03s"
+        "name": "Quick Frequency +3",
+        "heading": "Frequency Gain",
+        "effect": "Quick Frequency +3 / Replenishment Interval -0.03s"
       },
       "ind_strike_p3": {
-        "name": "Strike Composition +3",
-        "heading": "Composition Gain",
-        "effect": "Strike Composition Value +3 / Max HP +6"
+        "name": "Strike Frequency +3",
+        "heading": "Frequency Gain",
+        "effect": "Strike Frequency +3 / Max HP +6"
       },
       "ind_heavy_p3": {
-        "name": "Heavy Composition +3",
-        "heading": "Composition Gain",
-        "effect": "Heavy Composition Value +3 / Disruption Taken Reduction 9%"
+        "name": "Heavy Frequency +3",
+        "heading": "Frequency Gain",
+        "effect": "Heavy Frequency +3 / Disruption Taken Reduction 9%"
       },
       "ind_recover_p3": {
-        "name": "Recover Composition +3",
-        "heading": "Composition Gain",
-        "effect": "Recover Composition Value +3 / Damage Taken Reduction 6%"
+        "name": "Recover Frequency +3",
+        "heading": "Frequency Gain",
+        "effect": "Recover Frequency +3 / Damage Taken Reduction 6%"
       },
       "ind_all_p1": {
-        "name": "All Four Compositions +1",
-        "heading": "Composition Gain",
-        "effect": "All four Composition Values +1"
+        "name": "All Four Frequencies +1",
+        "heading": "Frequency Gain",
+        "effect": "All four Frequencies +1"
       },
       "ind_all_p2": {
-        "name": "All Four Compositions +2",
-        "heading": "Composition Gain",
-        "effect": "All four Composition Values +2"
+        "name": "All Four Frequencies +2",
+        "heading": "Frequency Gain",
+        "effect": "All four Frequencies +2"
       },
       "pow_quick_add1": {
         "name": "Quick Base Power +1",
@@ -946,14 +946,14 @@
         "effect": "All Cast Time -20%"
       },
       "ind_any_p4": {
-        "name": "One Composition +4",
-        "heading": "Composition Shift",
-        "effect": "Choose one spell line: Composition Value +4"
+        "name": "One Frequency +4",
+        "heading": "Frequency Shift",
+        "effect": "Choose one spell line: Frequency +4"
       },
       "ind_reforge_any_p3_m2": {
-        "name": "Composition Reforge +4 / -2",
-        "heading": "Composition Rebalance",
-        "effect": "Choose one spell line: Composition Value +4 / choose another: -2"
+        "name": "Frequency Reforge +4 / -2",
+        "heading": "Frequency Rebalance",
+        "effect": "Choose one spell line: Frequency +4 / choose another: -2"
       },
       "sp_draw_interval_m01": {
         "name": "Replenishment Interval -0.3s",
@@ -961,24 +961,24 @@
         "effect": "Replenishment Interval -0.3s"
       },
       "sp_quick_complete_strike_cast_m10_2s": {
-        "name": "Quick → Strike Flow",
+        "name": "Chain: Quick → Strike / Cast Time -60%, Damage +20%",
         "heading": "Flow Trace",
-        "effect": "When Strike begins casting within 0.40s after a Quick hit: Cast Time -60%, Damage Dealt +20%"
+        "effect": "Chain: Quick → Strike\nCast Time -60%, Damage +20%"
       },
       "sp_strike_complete_heavy_interrupt_m10_3s": {
-        "name": "Strike → Heavy Flow",
+        "name": "Chain: Strike → Heavy / Cast Time -40%, Damage +35%",
         "heading": "Flow Trace",
-        "effect": "When Heavy begins casting within 0.40s after a Strike hit: Cast Time -40%, Damage Dealt +35%"
+        "effect": "Chain: Strike → Heavy\nCast Time -40%, Damage +35%"
       },
       "sp_heavy_complete_recover_cast_m15_3s": {
-        "name": "Heavy → Recover Flow",
+        "name": "Chain: Heavy → Recover / Cast Time -50%, Healing +4",
         "heading": "Flow Trace",
-        "effect": "When Recover begins casting within 0.40s after a Heavy hit: Cast Time -50%, Healing +4"
+        "effect": "Chain: Heavy → Recover\nCast Time -50%, Healing +4"
       },
       "sp_recover_complete_quick_interrupt_p10_3s": {
-        "name": "Recover → Quick Flow",
+        "name": "Chain: Recover → Quick / Replenishment -1.0s, HP +3",
         "heading": "Flow Trace",
-        "effect": "When Quick begins casting within 0.40s after Recover completes: Next Replenishment -1.0s, restore 3 HP"
+        "effect": "Chain: Recover → Quick\nReplenishment -1.0s, HP +3"
       },
       "sp_discard_attack": {
         "name": "Unraveled Attack Trace",
@@ -1013,7 +1013,7 @@
       "core_awaken": {
         "name": "Forced Activation",
         "heading": "Forced Activation",
-        "effect": "Force a core to activate without meeting its composition requirement."
+        "effect": "Force a core to activate without meeting its frequency requirement."
       },
       "hp_max_p8": {
         "name": "Max HP +10",
@@ -1067,28 +1067,28 @@
       },
       "trim_quick_offense": {
         "name": "Quick Compression",
-        "heading": "Composition Compression",
-        "effect": "Quick Composition Value -2, Damage Dealt +5%, Disruption Taken Reduction 8%"
+        "heading": "Frequency Compression",
+        "effect": "Quick Frequency -2, Damage Dealt +5%, Disruption Taken Reduction 8%"
       },
       "trim_strike_offense": {
         "name": "Strike Compression",
-        "heading": "Composition Compression",
-        "effect": "Strike Composition Value -2, Damage Dealt +5%, Disruption Taken Reduction 8%"
+        "heading": "Frequency Compression",
+        "effect": "Strike Frequency -2, Damage Dealt +5%, Disruption Taken Reduction 8%"
       },
       "trim_heavy_offense": {
         "name": "Heavy Compression",
-        "heading": "Composition Compression",
-        "effect": "Heavy Composition Value -2, Damage Dealt +5%, Disruption Taken Reduction 8%"
+        "heading": "Frequency Compression",
+        "effect": "Heavy Frequency -2, Damage Dealt +5%, Disruption Taken Reduction 8%"
       },
       "trim_recover_offense": {
         "name": "Recover Compression",
-        "heading": "Composition Compression",
-        "effect": "Recover Composition Value -2, Damage Dealt +5%, Disruption Taken Reduction 8%"
+        "heading": "Frequency Compression",
+        "effect": "Recover Frequency -2, Damage Dealt +5%, Disruption Taken Reduction 8%"
       },
       "ind_reforge_any_p3_m3": {
-        "name": "Composition Reforge +3 / -3",
-        "heading": "Composition Rebalance",
-        "effect": "Choose one spell line: Composition Value +3 / choose another: -3"
+        "name": "Frequency Reforge +3 / -3",
+        "heading": "Frequency Rebalance",
+        "effect": "Choose one spell line: Frequency +3 / choose another: -3"
       },
       "legend_inscription_plus1": {
         "name": "Inscription Amplification",
@@ -1106,24 +1106,24 @@
         "effect": "Max HP +30, Damage Taken Reduction 20%"
       },
       "track_threshold_quick_draw": {
-        "name": "Quick Flow Plan",
-        "heading": "Composition Plan",
-        "effect": "At Quick Composition Value 7 / 11 / 15+: Quick completion shortens the next replenishment by 0.1s / 0.15s / 0.2s."
+        "name": "Quick Frequency 7/11/15+ / Quick completion shortens replenishment",
+        "heading": "Frequency Plan",
+        "effect": "Quick Frequency 7/11/15+\nQuick completion: Replenishment -0.10s / -0.15s / -0.20s"
       },
       "track_threshold_strike_damage": {
-        "name": "Strike Flow Plan",
-        "heading": "Composition Plan",
-        "effect": "At Strike Composition Value 7 / 11 / 15+: Strike Power +10% / +15% / +20%."
+        "name": "Strike Frequency 7/11/15+ / Strike Power rises",
+        "heading": "Frequency Plan",
+        "effect": "Strike Frequency 7/11/15+\nStrike Power +10% / +15% / +20%"
       },
       "track_threshold_heavy_cast": {
-        "name": "Heavy Flow Plan",
-        "heading": "Composition Plan",
-        "effect": "At Heavy Composition Value 7 / 11 / 15+: Heavy Cast Time -6% / -9% / -12%."
+        "name": "Heavy Frequency 7/11/15+ / Heavy Cast Time shortens",
+        "heading": "Frequency Plan",
+        "effect": "Heavy Frequency 7/11/15+\nHeavy Cast Time -6% / -9% / -12%"
       },
       "track_threshold_recover_heal": {
-        "name": "Recover Flow Plan",
-        "heading": "Composition Plan",
-        "effect": "At Recover Composition Value 7 / 11 / 15+: Recover Healing +2 / +3 / +4."
+        "name": "Recover Frequency 7/11/15+ / Recover Healing rises",
+        "heading": "Frequency Plan",
+        "effect": "Recover Frequency 7/11/15+\nRecover Healing +2 / +3 / +4"
       },
       "core_resonance_knife_quick_draw": {
         "name": "Core Echo: Wind / Tempo Support",
@@ -1151,9 +1151,9 @@
         "effect": "Freeze duration +0.2s."
       },
       "core_resonance_fire_burn_damage": {
-        "name": "Core Echo: Fire / Burn Extension",
+        "name": "Core Echo: Fire / Burn Damage +10%, Instant +20%",
         "heading": "Core Echo: Fire",
-        "effect": "Burn duration +2.0s."
+        "effect": "Burn damage +10%; Burn instant damage +20%."
       },
       "core_resonance_heal_regen_time": {
         "name": "Core Echo: Life / Vitality Refresh",
@@ -1191,9 +1191,9 @@
         "effect": "Damage to Fragile enemies +10pt, fragility duration +1.0s."
       },
       "core_unique_fire_burst": {
-        "name": "Core Ascension: Fire / Burn Detonation",
+        "name": "Core Ascension: Fire / Burn Extension",
         "heading": "Core Ascension: Fire",
-        "effect": "Burn detonation damage +30%."
+        "effect": "Burn duration +4.0s."
       },
       "core_unique_heal_hot_guard": {
         "name": "Core Ascension: Life / Vitality Surge",
@@ -1208,12 +1208,12 @@
       "sp_mid_band_offense": {
         "name": "Balance Offence",
         "heading": "Balance Offence",
-        "effect": "For each spell line with Composition Value 3-6: Damage Dealt +3%, Disruption Taken Reduction 5%."
+        "effect": "For each spell line with Frequency 3-6: Damage Dealt +3%, Disruption Taken Reduction 5%."
       },
       "sp_low_total_offense": {
         "name": "Lean Offence",
         "heading": "Lean Offence",
-        "effect": "Total Composition Value 20 or less: Damage Dealt +6% / Disruption Taken Reduction 10%. Total 12 or less: effects doubled."
+        "effect": "Total Frequency 20 or less: Damage Dealt +6% / Disruption Taken Reduction 10%. Total 12 or less: effects doubled."
       },
       "unique_stable_hp_guard": {
         "name": "Steady Guard",
@@ -1253,25 +1253,32 @@
     },
     "starterPresets": {
       "standard": {
-        "label": "Basic Form"
+        "label": "Basic Form",
+        "toolbarLabel": "Basic"
       },
       "quick": {
-        "label": "Quick-Leaning"
+        "label": "Quick-Leaning",
+        "toolbarLabel": "Quick"
       },
       "heavy": {
-        "label": "Heavy-Leaning"
+        "label": "Heavy-Leaning",
+        "toolbarLabel": "Heavy"
       },
       "sustain": {
-        "label": "Endurance-Leaning"
+        "label": "Endurance-Leaning",
+        "toolbarLabel": "Endurance"
       },
       "gladiator": {
-        "label": "Valga, the Iron Shell"
+        "label": "Valga, the Iron Shell",
+        "toolbarLabel": "Valga"
       },
       "sorcerer": {
-        "label": "Mirazel of Tangled Sigils"
+        "label": "Mirazel of Tangled Sigils",
+        "toolbarLabel": "Mirazel"
       },
       "priest": {
-        "label": "Sephira of Tree Crystal"
+        "label": "Sephira of Tree Crystal",
+        "toolbarLabel": "Sephira"
       }
     },
     "enemyTypes": {
@@ -1491,8 +1498,8 @@
       },
       "fire": {
         "1": "Heavy completion applies Burn, dealing damage over time.",
-        "2": "Burn ticks faster, strengthening its damage over time.",
-        "3": "Burn damage over time is strengthened further."
+        "2": "Damage over time becomes stronger and lightly disrupts enemy casting.",
+        "3": "Damage over time and disruption become stronger."
       },
       "barrier": {
         "1": "Recover heals at half value, but Recover cast start creates a Barrier and reflects enemy-card damage.",
@@ -1589,8 +1596,8 @@
         "shatter": "Shatter Damage",
         "burnDamage": "Burn Damage",
         "breaks": "Breaks",
-        "burnDetonation": "Burn Detonation",
-        "burnDelay": "Burn Disruption",
+        "burnDetonation": "Burn Instant",
+        "burnDelay": "Scorch Disruption",
         "barrierGained": "Barrier Gained",
         "barrierBlock": "Barrier Blocked"
       },
@@ -1636,14 +1643,14 @@
         "hammerShatter": "Shatter Damage",
         "lightningShock": "Lightning Damage",
         "burnDamage": "Burn Damage",
-        "burnDetonation": "Burn Detonation",
+        "burnDetonation": "Burn Instant",
         "fragileBonusDamage": "Fragile Bonus Damage",
         "totalDelay": "Total Disruption",
         "quickDelay": "Quick Disruption",
         "strikeDelay": "Strike Disruption",
         "heavyDelay": "Heavy Disruption",
         "discardJam": "Discard Jam",
-        "fireBurnDelay": "Burn Disruption",
+        "fireBurnDelay": "Scorch Disruption",
         "iceFreezeTime": "Freeze Time",
         "breakCount": "Breaks",
         "recoverHeal": "Recover Healing",
@@ -1667,18 +1674,18 @@
         "shatter": "Shatter Damage",
         "burnDamage": "Burn Damage",
         "breakCount": "Breaks",
-        "burnDetonation": "Burn Detonation",
-        "burnDelay": "Burn Disruption",
+        "burnDetonation": "Burn Instant",
+        "burnDelay": "Scorch Disruption",
         "heal": "Healing",
         "barrierGained": "Barrier Gained",
         "barrierBlock": "Barrier Blocked"
       },
       "record": {
         "cores": "Acquired Cores",
-        "indicators": "Final Tuning Composition",
+        "indicators": "Final Frequency Balance",
         "training": "Body Conditioning",
         "core": "Acquired Cores",
-        "indicator": "Final Tuning Composition",
+        "indicator": "Final Frequency Balance",
         "perk": "Body Conditioning"
       },
       "researchBadge": "Research Resources +{earned} / Held {total}",
@@ -1794,7 +1801,7 @@
       "tuningHouse": "Tuning House",
       "tuningHouseResourcePrefix": "",
       "journal": "Journal",
-      "tutorialReview": "Board Review",
+      "tutorialReview": "Tutorial",
       "howToPlay": "Guide",
       "toTitle": "Title",
       "howTo": "How to Play",
@@ -1832,7 +1839,7 @@
     },
     "panels": {
       "log": "Log",
-      "indicators": "Composition",
+      "indicators": "Frequency Balance",
       "playerInfo": "Player Details",
       "playerStatus": "Player Status",
       "starterConfig": "Starting Setup",
@@ -1863,7 +1870,7 @@
       "discardCooldown": "Discard CD {time}s",
       "discardExtendedLabel": "Extended",
       "panels": {
-        "indicators": "Tuning Composition",
+        "indicators": "Frequency Balance",
         "playerInfo": "Player Info"
       },
       "completeTuning": {
@@ -1911,7 +1918,7 @@
       "initialHp": "Initial HP",
       "handSize": "Standby Card Count",
       "playerSlots": "Player Slots",
-      "initialIndicator": "{track} Initial Composition",
+      "initialIndicator": "{track} Initial Frequency",
       "apply": "Apply Start Setup",
       "startArea": "Go to Survey Select with Setup",
       "reset": "Reset to Default",
@@ -1927,7 +1934,7 @@
     "internal": {
       "naturalDecay": "Natural Decay: {value} / sec",
       "nextDraw": "Next Replenishment: {timer}s / Interval {interval}s",
-      "virtualDeck": "Virtual Composition: {count}",
+      "virtualDeck": "Frequency Balance: {count}",
       "discardPile": "Discarded Cards: {count}",
       "nextCard": "Next: {card}",
       "areaCount": "Areas: {count}"
@@ -1975,7 +1982,7 @@
     "test": {
       "applyBuild": "Apply Build",
       "resetMetrics": "Reset Metrics",
-      "indicatorLabel": "{track} Composition",
+      "indicatorLabel": "{track} Frequency",
       "policyRewards": "Policy Findings",
       "rewardIds": "Finding IDs",
       "rewardPlaceholder": "Example:\ndmg_strike_p15\ncombo_quick_to_strike\nlegend_inscription_plus1\ntrack_threshold_quick_replenish\ntrack_threshold_heavy_cast",
@@ -2005,7 +2012,7 @@
         "shock": "Shock",
         "burn": "Burn Total",
         "burnTick": "Burn Tick",
-        "burnDetonate": "Burn Detonation",
+        "burnDetonate": "Burn Instant",
         "burnHeavyBonus": "Burn Bonus",
         "strikeFollowup": "Follow-up",
         "hammerShatter": "Shatter",
@@ -2048,60 +2055,62 @@
         "presetPriest": "✝ 4 normal finding choices",
         "freeze": "❄ Freeze {time}s",
         "freezeStacks": "🧊 Freeze {value}/{max}",
-        "freezeDamageTaken": "❄ Fragile Damage Taken {value} / {time}s",
+        "freezeDamageTaken": "❄ Fragile {time}s",
         "guard": "✨ Guard {time}s",
-        "barrier": "🛡 Barrier {value}/{max}",
-        "regen": "💚 Vitality {value}/s / {time}s",
+        "barrier": "🛡 Barrier",
+        "regen": "💚 Vitality {time}s",
         "shock": "⚡ Shock {value}/4",
-        "burn": "🔥 Burn {value}/s",
-        "stagger": "🪨 Stagger Disruption +{value}pt / {time}s",
+        "burn": "🔥 Burn {time}s",
+        "scorch": "♨ Scorch {time}s",
+        "stagger": "🪨 Stagger {time}s",
         "idle": "⏸ Idle",
         "casting": "⏳ Casting",
         "knife": "🌀 Wind {value}/{max}",
-        "knifeTempo": "🌀 Tempo Cast {value}",
+        "knifeTempo": "🌀 Tempo",
         "sword": "🔲 Steel {value}/{max}",
-        "breakMomentumCharge": "🪨 Next Attack Boost {value}",
+        "breakMomentumCharge": "🪨 Next Attack Boost",
         "combo": "🔗 {label} {time}s",
-        "strikeDamageTaken": "⚔ 🛡 Damage Taken {value}",
-        "heavyInterruptTaken": "🔨 ✋ Disruption Taken {value}",
-        "recoverDamageTaken": "💚 🛡 Damage Taken {value}",
-        "recoverInterruptTaken": "💚 ✋ Disruption Taken {value}",
-        "recoverCast": "💚 ⏱ Cast {value}",
-        "activeDamageTaken": "⚠ Current Damage Taken {value}",
-        "activeInterruptTaken": "⚠ Current Disruption Taken {value}",
-        "castingDamageTaken": "🛡 Casting Damage Taken {value}",
-        "idleReduction": "🛡 Idle Dmg Taken ↓{value}%",
-        "idleDamageTaken": "🛡 Idle Damage {value}",
-        "discardDamageDealt": "💥 Discard Damage {value}",
-        "discardDamageTaken": "🛡 Discard Damage Taken {value}",
-        "discardCast": "⏱ Discard Cast {value}",
-        "discardInterrupt": "💫 Discard Disruption {value}",
-        "discardInterruptTaken": "✋ Discard Disruption Taken {value}",
-        "nextCast": "🎯 Next Cast-Started Card Cast {value}",
-        "nextInterruptTaken": "🎯 Next Cast-Started Card Disruption Taken {value}",
-        "nextDamageDealt": "🎯 Next Cast-Started Attack Card Damage {value}",
-        "nextDamageTaken": "🎯 Next Damage Taken {value}",
-        "nextAttackInterruptGiven": "🎯 Next Cast-Started Attack Card Disruption {value}",
-        "nextDrawTime": "🃏 Next Replenish {value}",
-        "nextDrawCount": "🃏 Next Replenish {value}",
+        "strikeDamageTaken": "⚔ 🛡 Strike Cast",
+        "heavyInterruptTaken": "🔨 ✋ Heavy Cast",
+        "recoverDamageTaken": "💚 🛡 Recover Cast",
+        "recoverInterruptTaken": "💚 ✋ Recover Cast",
+        "recoverCast": "💚 ⏱ Recover Cast",
+        "activeDamageTaken": "⚠ Current Damage Taken",
+        "activeInterruptTaken": "⚠ Current Disruption Taken",
+        "castingDamageTaken": "🛡 Cast Guard",
+        "idleReduction": "🛡 Idle Guard",
+        "idleDamageTaken": "🛡 Idle Guard",
+        "discardDamageDealt": "💥 Discard CD",
+        "discardDamageTaken": "🛡 Discard CD",
+        "discardCast": "⏱ Discard CD",
+        "discardInterrupt": "💫 Discard CD",
+        "discardInterruptTaken": "✋ Discard CD",
+        "nextCast": "🎯 Next Cast",
+        "nextInterruptTaken": "🎯 Next Cast",
+        "nextDamageDealt": "🎯 Next Attack",
+        "nextDamageTaken": "🎯 Next Damage Taken",
+        "nextAttackInterruptGiven": "🎯 Next Attack",
+        "nextDrawTime": "🃏 Replenish Haste",
+        "nextDrawCount": "🃏 Replenish Boost",
         "prayer": "✝ Prayer {value}/3",
-        "slotBreakGuard": "🛡 Heavy Guard {value} / Dmg Taken ↓15%"
+        "slotBreakGuard": "🛡 Heavy Guard {value}"
       },
       "enemyState": {
         "freeze": "❄ Freeze {time}s",
         "freezeStacks": "🧊 Freeze {value}/{max}",
         "shock": "⚡ Shock {value}/4",
-        "burn": "🔥 Burn {value}/s / {time}s",
-        "regen": "💚 Vitality {value}/s / {time}s",
-        "barrier": "🛡 Barrier {value}/{max}",
-        "stagger": "🪨 Stagger Disruption +{value}pt / {time}s",
-        "idleReduction": "🛡 Damage Taken ↓{value}%",
+        "burn": "🔥 Burn {time}s",
+        "scorch": "♨ Scorch {time}s",
+        "regen": "💚 Vitality {time}s",
+        "barrier": "🛡 Barrier",
+        "stagger": "🪨 Stagger {time}s",
+        "idleReduction": "🛡 Idle Guard",
         "burstTelegraph": "⚠ Burst Warning {time}s"
       },
       "castReductionBadge": "Cast -{value}%",
       "damageReductionBadge": "Damage Taken ↓{value}%",
       "interruptReductionBadge": "Disruption Taken ↓{value}%",
-      "nextDrawTime": "🃏 Next Replenish {value}",
+      "nextDrawTime": "🃏 Replenish Haste",
       "nextDrawCount": "🃏 Replenish +{value}",
       "quickReturned": "Wind Return",
       "knife": "Wind",
@@ -2118,7 +2127,7 @@
     },
     "areaHub": {
       "home": {
-        "tutorialTitle": "Tuning Board Review",
+        "tutorialTitle": "Tutorial",
         "tutorialDesc": "Review how to handle the tuning board before entering the field.",
         "tutorialStateTodo": "Not Reviewed",
         "tutorialStateDone": "Reviewed",
@@ -2140,7 +2149,7 @@
         "startTutorial": "Review the Tuning Board"
       },
       "tutorial": {
-        "title": "Tuning Board Review",
+        "title": "Tutorial",
         "lead": "A short practical review before field survey. Learn the four basic sigils and the flow of casting, reserve, and replenishment.",
         "guidedChainTitle": "Basic Handling Review",
         "guidedChainDesc": "Practice Strike, Quick, Heavy, Recover, and basic slot operation.",
@@ -2148,6 +2157,33 @@
         "guidedChainNote": "Recommended before the first survey.",
         "guidedChainAction": "Begin Review",
         "metaLabel": "Training Survey"
+      },
+      "surveyGuide": {
+        "button": "Survey Plan",
+        "title": "Review Survey Plan",
+        "lead": "Where should I start?\nI should begin with the casting style that felt easiest to use.",
+        "coreTitle": "Choose a Core",
+        "coreLead": "If I want to build around {track}, which core should I investigate?",
+        "rethink": "Rethink",
+        "close": "Close",
+        "targetBadge": "✓ Next Site",
+        "activeBanner": "Survey Plan: {core} → {region}",
+        "tracks": {
+          "quick": { "label": "Quick", "desc": "Good at disruption" },
+          "strike": { "label": "Strike", "desc": "Stable and easy to use" },
+          "heavy": { "label": "Heavy", "desc": "Can break enemy casts" },
+          "recover": { "label": "Recover", "desc": "Good for longer fights" }
+        },
+        "cores": {
+          "knife": "Quick may return to hand.\nThe next card you cast becomes a little faster.",
+          "lightning": "Repeated Quick triggers extra damage.",
+          "sword": "Repeated Strike triggers follow-up attacks.",
+          "ice": "Repeated Strike freezes the enemy.\nAfter freezing, the enemy takes more damage for a short time.",
+          "hammer": "Heavy inflicts Stagger.\nFor a short time, your disruption against the enemy increases.",
+          "fire": "Heavy inflicts Burn.\nFor a short time, the enemy takes damage over time.",
+          "heal": "Recover grants Vitality.\nFor a short time, you recover over time and Quick / Strike / Heavy Power increases.",
+          "barrier": "Recover grants Barrier.\nWhile the barrier is active, part of damage taken is reflected."
+        }
       },
       "unlockNotice": {
         "openTuningType": "Open Tuning Forms",
@@ -2174,8 +2210,8 @@
             "desc": "Start each survey with +1 Reaction Slip."
           },
           "initial_deck_boost": {
-            "title": "Initial Tuning Composition",
-            "desc": "At survey start, increase one chosen spell line's Composition Value by 1."
+            "title": "Initial Frequency Balance",
+            "desc": "At survey start, increase one chosen spell line's Frequency by 1."
           },
           "x3_offer_plus": {
             "title": "x -3 Findings Candidate +1",
@@ -2206,10 +2242,10 @@
       "researchPrep": {
         "skip": "Skip",
         "initialDeckBoost": {
-          "title": "Tuning Composition Adjustment",
-          "body": "Choose one spell line to strengthen at the start of this survey (Composition Value +{amount}).",
-          "choice": "Composition Value +{amount}",
-          "skipDesc": "Do not adjust the tuning composition this time."
+          "title": "Frequency Balance Adjustment",
+          "body": "Choose one spell line to strengthen at the start of this survey (Frequency +{amount}).",
+          "choice": "Frequency +{amount}",
+          "skipDesc": "Do not adjust the frequency balance this time."
         },
         "coreConditionMinus1": {
           "title": "Core Sync Requirement -1",
@@ -2236,22 +2272,22 @@
           ]
         },
         "acquire": {
-          "titleClaimed": "Core Trace Obtained",
+          "titleClaimed": "Core Unlocked",
           "titleActivated": "Core Trace Activated",
           "titleActive": "Core Trace Already Active",
-          "stateActivated": "Activated",
+          "stateActivated": "This survey activates {core}.",
           "stateClaimed": "Obtained",
           "effectTitle": "Synchronized Effect",
           "inscriptionTitle": "{branch} Inscription",
           "inscriptionLine": "The first matching standby card is protected by an inscription.",
           "effectPrefix": "Effect:",
-          "futureLead": "Further synchronization will deepen this core trace.",
+          "futureLead": "Claimed core information can activate in later surveys when conditions are met.",
           "firstTitleFallback": "First Core Trace",
           "effectRows": {
-            "knifeQuickReturn": "Used Quick return chance: {chance}.",
+            "knifeQuickReturn": "Quick return chance: {chance}.",
             "knifeQuickHasteGrant": "Grants Haste on Quick completion.",
-            "knifeQuickHaste": "Haste: next cast-started card Cast Time {haste}.",
-            "knifeQuickReturnFailDamage": "If Quick is not returned to hand: {damage} damage.",
+            "knifeQuickHaste": "Haste: next card Cast Time {haste}.",
+            "knifeQuickReturnFailDamage": "Failed Quick return: deal {damage} damage.",
             "swordFollowupThreshold": "Repeated Strike completions release a follow-up blow.",
             "swordFollowupDamage": "Follow-up damage increases.",
             "swordOpeningFollowup": "The opening Strike gains an additional follow-up.",
@@ -2259,8 +2295,10 @@
             "hammerBreakPriorityPlusRandom": "Heavy breaks 1 casting card first, then 1 additional remaining card.",
             "hammerBreakPriorityCasting": "Heavy prioritizes casting cards when choosing break targets.",
             "fireBurnOnHeavy": "Applies Burn on Heavy completion.",
-            "fireBurnRecoverOnHeavy": "Against a burning enemy, Heavy detonates remaining Burn damage before reapplying Burn.",
+            "fireBurnRecoverOnHeavy": "Against Burning: Heavy triggers remaining Burn damage before reapplying Burn.",
             "fireBurnTick": "Burn: {damage} damage every {interval}.",
+            "fireBurnTickScorch": "Burn: {damage} damage every {interval}; applies Scorch for 4.0s.",
+            "fireScorchTick": "Scorch: every 2.0s, disrupts the cast closest to completion by {delay}.",
             "fireBurningHeavyBonus": "Heavy against a burning enemy gains bonus effect.",
             "iceFreezeOnStrike": "Adds Freeze stacks on Strike completion.",
             "iceFreezeFragile": "Freeze also leaves the enemy fragile.",
@@ -2386,7 +2424,9 @@
         "coreAcquireLabel": "Core Trace",
         "usageLabel": "Enemy Use",
         "nextGoalLabel": "Next Goal",
-        "nextGoalValue": "{value}",
+        "goalShortLabel": "Goal",
+        "goalCompleteShort": "Complete",
+        "nextGoalValue": "Sync at {stage}",
         "nextGoalComplete": "Cleared",
         "coreBossLabel": "Core Sync",
         "coreBossDefeated": "Primary core creature defeated",
@@ -2451,17 +2491,17 @@
       }
     },
     "indicator": {
-      "help": "Higher composition values make matching sigils appear more often."
+      "help": "Higher frequencies make matching sigils appear more often."
     },
     "playInfo": {
       "note": "Use the summary by default, and open details only when you need the combined values.",
       "groups": {
-        "indicator": "Composition",
+        "indicator": "Frequency Balance",
         "attack": "Offense",
         "defense": "Defense",
         "conditional": "Conditional Effects",
         "special": "Special",
-        "core": "Core Composition",
+        "core": "Core Build",
         "always": "Always Active",
         "pending": "Pending One-Shot",
         "combo": "Combo Effects",
@@ -2500,7 +2540,7 @@
         "coreSelection": "Selected Cores",
         "coreExpand": "Core Expansion",
         "coreSpecial": "Core Findings",
-        "composition": "Tuning Composition",
+        "composition": "Frequency Balance",
         "damage": "Damage",
         "defense": "Defense",
         "cast": "Cast",
@@ -2588,7 +2628,7 @@
         "hammerStagger": "Rock Stagger",
         "flameBurnTickDamage": "Fire Burn Damage / Tick",
         "flameBurningHeavyBonus": "Fire Burning Heavy Bonus",
-        "flameBurnTickDelay": "Flame Burn Tick Delay",
+        "flameBurnTickDelay": "Flame: Scorch Disruption",
         "flameBurnTickInterval": "Flame Burn Tick Interval",
         "flameBurnDuration": "Flame Burn Duration",
         "flameBurnDps": "Fire Burn DPS",
@@ -2714,8 +2754,8 @@
         "skipCount": "Pass Count",
         "rp": "Reaction Slips",
         "hand": "Standby Cards",
-        "deck": "Tuning Composition",
-        "deckCount": "Composition Value",
+        "deck": "Frequency Balance",
+        "deckCount": "Frequency",
         "coreUnique": "Core Unique",
         "inscription": "Inscription",
         "postCastLock": "Post-Cast Lock"
@@ -2755,7 +2795,7 @@
         "rewardHistory": "Findings History",
         "rp": "Reaction Slip",
         "reroll": "Reanalysis",
-        "deck": "Composition Value",
+        "deck": "Frequency",
         "hand": "Standby Cards",
         "interrupt": "Disruption"
       },
@@ -2781,8 +2821,8 @@
         "inactiveTracks": "No matching spell lines.",
         "bandOffense": "{count} line(s) → Damage Dealt {damage} / Disruption Taken Reduction {disruption}",
         "bandTempo": "{count} line(s) → Cast Time {cast} / Replenishment Interval {replenish}",
-        "inactiveTotal": "Total composition condition inactive.",
-        "lowTierDouble": "Doubled at low total composition.",
+        "inactiveTotal": "Total frequency condition inactive.",
+        "lowTierDouble": "Doubled at low total frequency.",
         "lowTier": "{threshold} or less",
         "lowOffense": "Lean Offence active.",
         "lowTempo": "Lean Cycle active."
@@ -2800,8 +2840,8 @@
         "trackThresholdPower": "Power{value}",
         "trackThresholdCastTime": "Cast Time{value}",
         "trackThresholdHealing": "Healing{value}",
-        "trackThresholdInactive": "Composition plan inactive",
-        "trackThresholdActive": "Composition plan active",
+        "trackThresholdInactive": "Frequency plan inactive",
+        "trackThresholdActive": "Frequency plan active",
         "cardUseCount": "{card} {count} times",
         "runTrackCountSuffix": "times"
       }
@@ -2834,8 +2874,8 @@
         "heavy_casting": "While Casting Heavy"
       },
       "headings": {
-        "heading_indicator_gain": "Composition Gain",
-        "heading_indicator_convert": "Composition Conversion",
+        "heading_indicator_gain": "Frequency Gain",
+        "heading_indicator_convert": "Frequency Conversion",
         "heading_power_up": "Power",
         "heading_heal_up": "Healing",
         "heading_damage_up": "Dmg Dealt",
@@ -2851,7 +2891,7 @@
         "heading_core_expand": "Core Expansion",
         "heading_core_upgrade": "Core Upgrade",
         "heading_special": "Special",
-        "indicator": "Composition Shift",
+        "indicator": "Frequency Shift",
         "power": "Power",
         "heal": "Healing",
         "damage": "Dmg Dealt",
@@ -2864,7 +2904,7 @@
         "core": "Core Trace",
         "special": "Special",
         "legend": "Legend",
-        "threshold": "Composition Plan",
+        "threshold": "Frequency Plan",
         "inscription": "Inscription"
       }
     },
@@ -2903,7 +2943,7 @@
       "interruptImmunePrefix": "Negate disruption for",
       "interruptImmuneSuffix": "after cast start",
       "maxHpLabel": "Max HP",
-      "coreAwakenEffect": "Force a core to activate without meeting its composition requirement.",
+      "coreAwakenEffect": "Force a core to activate without meeting its frequency requirement.",
       "coreExpandEffect": "Obtain one additional available core trace at Lv1.",
       "coreLevelUpEffect": "Raise one owned core trace by 1 level."
     },
@@ -2914,9 +2954,9 @@
       "trackPowerFlat": "{track} Power {value}",
       "recoverHealFlat": "Recover Heal {value}",
       "allInterruptTakenPct": "Disruption Taken Reduction {value}",
-      "quickReturnChance": "Used Quick return chance {value}",
-      "quickTempoHaste": "Haste: next cast-started card Cast Time {value}",
-      "quickReturnFailDamage": "If Quick is not returned: {value} damage",
+      "quickReturnChance": "Quick return chance {value}",
+      "quickTempoHaste": "Haste: next card Cast Time {value}",
+      "quickReturnFailDamage": "Failed Quick return: deal {value} damage",
       "quickStreakDrawThreshold": "Every {value} Quick completions: Replenish +1",
       "strikeFollowupThreshold": "Every {value} Strike completions: trigger follow-up",
       "strikeFollowupDamageMultiplier": "Strike follow-up damage ×{value}",
@@ -2925,14 +2965,14 @@
       "heavyBreakPriorityCasting": "Heavy prioritizes casting cards when choosing break targets",
       "heavyBreakPriorityPlusRandom": "Heavy breaks 1 casting card first, then 1 additional remaining card",
       "burnOnHeavy": "Applies Burn on Heavy completion",
-      "burnRecoverOnHeavy": "Against a burning enemy, Heavy detonates remaining Burn damage before reapplying Burn",
+      "burnRecoverOnHeavy": "Against Burning: Heavy triggers remaining Burn damage before reapplying Burn",
       "burnMaxStacks": "Burn max stacks {value}",
       "burnPerSecond": "Burn Damage {value}/s",
       "burnTickDamage": "Burn Damage {value}/tick",
       "burningHeavyBonusDamage": "Heavy against a burning enemy deals {value} damage",
-      "burnDetonationBonus": "Burn detonation damage {value}",
+      "burnDetonationBonus": "Burn instant damage {value}",
       "burnTickInterval": "Burn tick interval {value}s",
-      "burnTickDelay": "Burn delay {value}s",
+      "burnTickDelay": "Scorch: disrupts the cast closest to completion by {value}s every 2.0s",
       "burnDuration": "Burn duration {value}s",
       "freezeOnStrike": "Adds Freeze stacks on Strike completion",
       "freezeThreshold": "Freeze threshold {value}",
@@ -2969,14 +3009,14 @@
       "iceFreeze": "Adds Freeze stacks on Strike completion",
       "iceFragile": "Fragile: Damage Taken +{value}%",
       "fireBurn": "Applies Burn on Heavy completion",
-      "fireBurnTick": "Burn {damage} damage / {interval}",
+      "fireBurnTick": "Burn {damage} damage / {interval}; applies Scorch for 4.0s",
       "barrierCreate": "Recover cast start: gain Barrier",
       "barrierAmount": "Barrier durability ×{value}",
       "barrierInterrupt": "While Barrier is active: Disruption Taken Reduction {value}%"
     },
     "rewardTypes": {
-      "indicator_add": "Composition Gain",
-      "indicator_shift": "Composition Shift",
+      "indicator_add": "Frequency Gain",
+      "indicator_shift": "Frequency Shift",
       "power_add": "Power",
       "heal_add": "Healing",
       "damage_percent": "Dmg Dealt",
@@ -3009,17 +3049,17 @@
       "other": "Finding"
     },
     "rewardSystem": {
-      "coreAwakenPrompt": "Force a core to activate without meeting its composition requirement.",
+      "coreAwakenPrompt": "Force a core to activate without meeting its frequency requirement.",
       "coreExpandPrompt": "Choose an additional core to activate from an active line.",
       "coreLevelPrompt": "Choose one active core and raise its level by 1.",
       "coreActivationTitle": "Core Activation",
-      "coreActivationPrompt": "Choose a core to activate from a line that meets its composition requirement.",
+      "coreActivationPrompt": "Choose a core to activate from a line that meets its frequency requirement.",
       "coreUpgradeTitle": "Core Upgrade",
       "coreUpgradePrompt": "Choose one active core and raise its level by 1.",
       "coreExpansionTitle": "Core Expansion",
       "coreExpansionPrompt": "Choose an additional core to activate from an active line.",
       "forcedActivationTitle": "Forced Activation",
-      "forcedActivationPrompt": "Force a core to activate without meeting its composition requirement.",
+      "forcedActivationPrompt": "Force a core to activate without meeting its frequency requirement.",
       "coreActivationMeta": "{track} line / Lv{level} activation",
       "coreUpgradeMeta": "Current Lv{current} → Lv{next}",
       "coreExpansionMeta": "{track} line / additional activation",
@@ -3050,7 +3090,7 @@
         "healing": "Healing",
         "draws": "Replenishments",
         "rewards": "Findings",
-        "indicators": "Composition Values",
+        "indicators": "Frequencies",
         "cores": "Cores",
         "training": "Training"
       }
@@ -3181,7 +3221,7 @@
         "barrierReflect": "Crystal Reflection"
       },
       "rewardKind": {
-        "indicator": "Composition Gain",
+        "indicator": "Frequency Gain",
         "trim": "Compression",
         "attack": "Attack",
         "defense": "Defense",
@@ -3272,7 +3312,7 @@
       "areaSelectTitle": "Area Select",
       "areaSelectTutorialOnly": "Review the tuning board first.",
       "areaSelectLead": "Choose the next survey destination.",
-      "tutorialArea": "Tuning Board Review",
+      "tutorialArea": "Tutorial",
       "hub": "Survey Hub",
       "best": "Best",
       "coreUnlock": "Core Trace",
@@ -3286,8 +3326,8 @@
       "coreRewardTextMulti": "Choose one core finding from the synchronized traces.",
       "stageRewardTitle": "Stage Findings",
       "chooseUpgradeTitle": "Choose a Finding",
-      "rewardLead": "Choose 1 normal finding. If you meet the composition value condition, a core finding will appear next.",
-      "synergyBiasLead": "Findings are slightly biased toward your current tuning composition.",
+      "rewardLead": "Choose 1 normal finding. If you meet the frequency condition, a core finding will appear next.",
+      "synergyBiasLead": "Findings are slightly biased toward your current frequency balance.",
       "growBuildLead": "Grow the flow you want to read and shape.",
       "rerollPointDesc": "Reaction Slips are left by passing findings or completing battle missions.",
       "rerollUseDesc": "Spend 1 Reaction Slip to reanalyze the current candidates.",
@@ -3353,7 +3393,7 @@
             "items": [
               "The enemy is in the upper center; the player is in the lower center.",
               "Your standby cards are shown at the bottom of the screen.",
-              "The right side shows your tuning composition and current modifiers."
+              "The right side shows your frequency balance and current modifiers."
             ]
           }
         ],
@@ -3471,13 +3511,13 @@
         "id": "growth",
         "label": "Core Traces and Survey Areas",
         "title": "Core Traces and Survey Areas",
-        "lead": "Composition values and core traces decide how your tuning board develops during a survey.",
+        "lead": "Frequencies and core traces decide how your tuning board develops during a survey.",
         "blocks": [
           {
             "title": "Cores",
             "items": [
               "Each basic spell line has corresponding core traces.",
-              "Increasing composition values gradually opens the corresponding core traces.",
+              "Increasing frequencies gradually opens the corresponding core traces.",
               "Obtaining cores greatly changes sigil performance and playstyle."
             ]
           },
